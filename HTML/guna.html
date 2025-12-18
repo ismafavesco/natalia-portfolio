@@ -1,0 +1,592 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script>
+		(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+		(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+		m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+		})(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+		
+		ga('create', 'code_here', 'auto');
+		ga('send', 'pageview');
+	</script>
+    
+    <title>Natalia – GUNA</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="GUNA swimwear by Natalia Gummer – Clean silhouettes, underwater colors, and pieces that feel like late afternoons by the water" />
+    <meta name="author" content="Favesco">
+    <meta charset="UTF-8" />    
+    <link rel="icon" type="image/ico" href="favicon.ico" />
+    <link href="style.css" rel="stylesheet" />
+    <link href="css/all.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700" rel="stylesheet"> 
+    <style>
+        /* GUNA Page Specific Hero Spacing */
+        #hero.has-image #hero-caption {
+            padding-top: 20vh !important;
+        }
+        #hero.has-image .hero-title-wrapper {
+            margin-top: 20px !important;
+        }
+        
+        /* GUNA Hero Title Color - Only for GUNA page */
+        /* This style block is only in guna.html, so it only affects this page */
+        #hero.has-image .hero-title,
+        #hero.has-image .hero-title span {
+            color: #FFF7E2 !important;
+        }
+        
+        /* GUNA Hero Subtitle and Arrow - Same color as title */
+        #hero.has-image .hero-subtitle,
+        #hero.has-image .hero-subtitle span {
+            color: #FFF7E2 !important;
+        }
+        
+        #hero.has-image .hero-arrow i.arrow-icon {
+            border-color: #FFF7E2 !important;
+        }
+        
+        #hero.has-image .hero-arrow i.arrow-icon::after {
+            background-color: #FFF7E2 !important;
+        }
+        
+        /* Desktop - Full opacity for decorative images */
+        .guna-decorative-images > div {
+            opacity: 1 !important;
+        }
+        
+        /* Estrella always keeps full opacity */
+        .guna-estrella {
+            opacity: 1 !important;
+        }
+        
+        /* Make decorative images more visible on mobile for background decoration */
+        @media only screen and (max-width: 767px) {
+            .guna-decorative-images > div:not(.guna-estrella) {
+                opacity: 0.4 !important;
+            }
+            .guna-decorative-images img {
+                width: 80px !important;
+            }
+        }
+        
+        /* Adjust decorative images on tablet */
+        @media only screen and (max-width: 1024px) and (min-width: 768px) {
+            .guna-decorative-images > div:not(.guna-estrella) {
+                opacity: 0.6 !important;
+            }
+            .guna-decorative-images img {
+                width: 60px !important;
+            }
+        }
+    </style>
+   
+</head>
+
+
+<body class="hidden hidden-ball smooth-scroll" data-primary-color="#ff0000">
+
+	
+	<main>		
+        <!-- Preloader -->
+        <div class="preloader-wrap" data-firstline="Stay" data-secondline="Relaxed">
+            <div class="outer">
+                <div class="inner">                    
+                    <div class="trackbar">
+                    	<ul class="preloader-intro">
+                        	<li class="preloader-list">salt</li>
+                            <li class="preloader-list">warm</li>
+                            <li class="preloader-list">Guna</li>
+                            <li class="preloader-list">Sun</li>
+                            <li class="preloader-list">water</li>
+                        </ul>
+                        <div class="loadbar"></div>
+                    </div>
+                    <div class="percentage-wrapper"><div class="percentage" id="precent"></div></div>
+                    <div class="percentage-intro">Please Wait</div>                     
+                </div>
+            </div>
+        </div>
+        <!--/Preloader -->      
+        
+        <div class="cd-index cd-main-content">
+    
+        <!-- Page Content -->
+        <div id="page-content" class="dark-content" data-bgcolor="#fff">
+            
+            <!-- Header -->
+            <header class="fullscreen-menu invert-header" data-menucolor="#171717">
+                <div id="header-container">
+                
+                
+                <!-- Logo -->
+                <div id="logo" class="hide-ball">
+                    <a class="ajax-link" data-type="page-transition" href="index.html">
+                        <img class="black-logo" src="images/logo.png" alt="Natalia Logo">
+                        <img class="white-logo" src="images/logo-white.png" alt="Natalia Logo">
+                    </a>
+                </div>
+                <!--/Logo -->
+                            
+                
+                <!-- Navigation -->
+                <nav> 
+                	<div class="nav-height">
+                        <div class="outer">
+                            <div class="inner">           
+                                <ul data-breakpoint="1025" class="flexnav">
+                                    <li class="link menu-timeline">
+                                        <a class="ajax-link active" href="index.html" data-type="page-transition">
+                                            <div class="before-span">
+                                                <span data-hover="Welcome">Welcome</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    
+                                    <li class="link menu-timeline">
+                                        <a class="ajax-link" data-type="page-transition" href="about.html">
+                                            <div class="before-span">
+                                                <span data-hover="ME">ME</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                   
+                                    <li class="link menu-timeline">
+                                        <a class="ajax-link" href="sereno.html" data-type="page-transition">
+                                            <div class="before-span">
+                                                <span data-hover="SERENO">SERENO</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="link menu-timeline">
+                                        <a class="ajax-link" data-type="page-transition" href="contact.html">
+                                            <div class="before-span">
+                                                <span data-hover="CONTACT">CONTACT</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                </ul>
+                                  
+                            </div>
+                        </div> 
+                    </div>          
+                </nav>
+                <!--/Navigation -->
+                
+                
+                <!-- Menu Burger -->
+                <div class="button-wrap right menu burger-lines">
+                    <div class="icon-wrap parallax-wrap">
+                        <div class="button-icon parallax-element">
+                            <div id="burger-wrapper">
+                                <div id="menu-burger">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="button-text sticky right"><span data-hover="Menu">Menu</span></div> 
+                </div>
+                <!--/Menu Burger -->
+            
+                </div>
+            </header>
+            <!--/Header -->        
+            
+            
+            <div id="show-filters" class="" data-tooltip="Show Filters" data-placement="top">
+                <div class="show-filters-wrap parallax-wrap">                                                    
+                    <div class="open-filters parallax-element">
+                        <i class="fa-solid fa-sort"></i> 
+                    </div> 
+                </div> 
+            </div>
+            
+            
+            
+            
+            <!-- Filters Overlay -->
+            <div id="filters-overlay">                
+                <div id="close-filters"></div>
+                <div class="outer">
+                    <div class="inner">    
+                        <ul id="filters">
+                            <li class="filters-timeline link"><a id="all" href="#" data-filter="*" class="active hide-ball">All Pieces</a></li>
+                            <li class="filters-timeline link"><a href="#" data-filter=".photo" class="hide-ball">Bikinis</a></li>                                                       
+                            <li class="filters-timeline link"><a href="#" data-filter=".branding" class="hide-ball">One-Pieces</a></li> 
+                            <li class="filters-timeline link"><a href="#" data-filter=".design" class="hide-ball">Sets</a></li>
+                            <li class="filters-timeline link"><a href="#" data-filter=".video" class="hide-ball">Editorials</a></li>
+                        </ul>
+                        
+                    </div>
+                </div>
+            </div>
+            <!-- Filters Overlay -->
+            
+            <!-- Content Scroll -->
+            <div id="content-scroll">
+            
+            
+                <!-- Main -->
+                <div id="main">
+                
+                   <!-- Hero Section -->
+<div id="hero" class="has-image">
+    <div id="hero-styles">
+        <div id="hero-caption" class="content-max-width parallax-scroll-caption block-title marquee-title1">
+            <div  class="inner">                                	
+                <div  class="hero-arrow"><i class="arrow-icon"></i></div>
+                <h5 class="hero-subtitle">
+                    <span>GUNA Swimwear</span>
+                </h5>                                                                 
+                <div class="hero-title-wrapper">
+                    <h1 class="hero-title">
+                        <span>Swimwear </span>
+                        <span>Made</span>
+                        <span>To Last</span>
+                    </h1>
+                </div>                                    
+            </div>
+        </div>
+        <div id="hero-description" class="content-max-width">
+            <div class="inner">
+                <div class="one_half"></div>
+                <div class="one_half last">
+                    <div class="hero-text" style="font-size: 32px; line-height: 48px; font-weight: 300; letter-spacing: 0.3px; color: #FFFFFF;">
+                        <span style="font-style: italic; font-weight: 400;">
+                            GUNA imagines a world where people wake up to calm, warmth, and the freedom to love boldly.
+                        </span>
+                        <br><br>
+                        <span style="font-weight: 300;">
+                            Our limited collections honors that feeling, timeless silhouettes, deep-water tones, and materials chosen for beauty and endurance.
+                        </span>
+                    </div>
+                </div>                                                                
+            </div>
+        </div>                                  
+    </div>
+</div>
+<div id="hero-image-wrapper">
+    <div id="hero-background-layer" class="parallax-scroll-image">
+        <div id="hero-bg-image" style="background-image:url(images/gunahero.jpg)"></div>
+    </div>
+</div>                      
+<!--/Hero Section -->   
+
+                         
+                    
+                    <!-- Main Content -->
+                    <div id="main-content">
+                        <!-- Main Page Content -->
+                        <div id="main-page-content" class="content-max-width">
+                            
+                            <!-- About GUNA Section -->
+                            <div class="content-row row_padding_top light-section change-header-color" data-bgcolor="#fff" style="position: relative; overflow: visible;">
+                                
+                                <!-- Decorative Images -->
+                                <div class="guna-decorative-images" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; pointer-events: none; z-index: 0;">
+                                 
+                                    <!-- Top Right -->
+                                    <div class="slowed-image-right has-animation guna-estrella" style="position: absolute; top: 20px; right: 5%; width: 100px; opacity: 1;">
+                                        <img src="images/guna/estrella.jpg" alt="GUNA Detail" style="width: 100%; height: auto; border-radius: 50%; transform: rotate(20deg);">
+                                    </div>
+                                    
+                                    <!-- Bottom Left -->
+                                    <div class="slowed-image-left has-animation" style="position: absolute; bottom: -40px; left: 8%; width: 110px; opacity: 1;">
+                                        <img src="images/guna/flor.jpg" alt="GUNA Detail" style="width: 100%; height: auto; border-radius: 50%; transform: rotate(10deg);">
+                                    </div>
+                                    
+                                    <!-- Bottom Right -->
+                                    <div class="slowed-image-right has-animation" style="position: absolute; bottom: -30px; right: -20px; width: 130px; opacity: 1;">
+                                        <img src="images/guna/corazon1.jpg" alt="GUNA Detail" style="width: 100%; height: auto; border-radius: 50%; transform: rotate(-25deg);">
+                                    </div>
+                                    
+                                   
+                                </div>
+                                
+                                <div class="one_fourth" style="position: relative; z-index: 1;"></div>
+                                <div class="two_fourth" style="position: relative; z-index: 1;">
+                                    <h1 class="big-title has-mask-fill">About GUNA</h1>
+                                </div>
+                                <div class="one_fourth last" style="position: relative; z-index: 1;"></div>
+                                <hr style="position: relative; z-index: 1;">
+                                <div class="one_fourth" style="position: relative; z-index: 1;">
+                                    <h6 class="has-animation has-icon">Story</h6>
+                                </div>
+                                <div class="two_fourth" style="position: relative; z-index: 1;">
+                                    <p class="has-animation" data-delay="50">GUNA was born from my childhood in Ixtapa Zihuatanejo a life spent in bikinis, sunlight, and the freedom of self-expression.<br><br>Each piece is a personal memory turned into design: warm colors, icy hues, soft textures, and silhouettes that feel calm and confident. GUNA is art you can wear. Circular, regenerative, meaningful.</p>
+                                </div>
+                                <div class="one_fourth last" style="position: relative; z-index: 1;"></div>
+                            </div>
+                            
+                            <!-- Portfolio Wrap -->
+                            <div id="itemsWrapperLinks" class="portfolio-wrap parallax-three-grid below-caption1 content-full-width fade-scaleout-effect">                
+                                <!-- Portfolio Columns -->
+                                <div id="itemsWrapper" class="portfolio webgl-fitthumbs fx-one">
+    
+                                    <!-- La Laguna Collection -->
+                                    <div class="item tall trigger-item branding design" data-color="#2a7067" data-firstline="View" data-secondline="Collection" data-startparallax="0" data-endparallax="0.3">
+                                        <div class="item-parallax">
+                                            <div class="item-appear">                                    		
+                                                <div class="item-content">                            	                                    
+                                                    <a class="item-wrap ajax-link" data-type="page-transition" href="guna.html"></a>
+                                                    <div class="item-wrap-image">
+                                                        <img src="images/01hero.jpg" class="item-image grid__item-img trigger-item-link" alt="GUNA – La Laguna Collection">
+                                                    </div>
+                                                    <img class="grid__item-img grid__item-img--large" src="images/01hero.jpg" alt="GUNA – La Laguna Collection" />
+                                                </div>                                             
+                                            </div>
+                                            <div class="item-caption-wrapper">
+                                                <div class="item-caption">
+                                                    <div class="item-arrow"><i class="arrow-icon"></i></div>
+                                                    <div class="item-date">2026</div>
+                                                    <div class="item-cat">Collection</div>
+                                                    <div class="item-title"><span>"La Laguna</span> <span>01</span></div>                                                    
+                                                </div>
+                                            </div>
+                                        </div>                                        
+                                    </div>
+                                    
+                                    <!-- Coming Soon -->
+                                    <div class="item delayed-item trigger-item design photo" data-color="#3d5662" data-firstline="Coming" data-secondline="Soon" data-startparallax="-0.3" data-endparallax="0.3">
+                                        <div class="item-parallax">
+                                            <div class="item-appear">                                    	
+                                                <div class="item-content">                            	                                    
+                                                    <div class="item-wrap-image">
+                                                        <img src="images/02hero.jpg" class="item-image grid__item-img trigger-item-link" alt="GUNA – Coming Soon" style="opacity: 0.5;">
+                                                    </div>
+                                                    <img class="grid__item-img grid__item-img--large" src="images/02hero.jpg" alt="GUNA – Coming Soon" style="opacity: 0.5;" />
+                                                </div>                                            
+                                            </div>
+                                            <div class="item-caption-wrapper">
+                                                <div class="item-caption">         
+                                                    <div class="item-arrow"><i class="arrow-icon"></i></div>
+                                                    <div class="item-date"></div>
+                                                    <div class="item-cat">Next Collection</div>
+                                                    <div class="item-title"><span>Coming</span> <span>Soon...</span></div>                                                    
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- Coming Soon -->
+                                    <div class="item tall trigger-item design photo change-header" data-color="#3d5662" data-firstline="Coming" data-secondline="Soon" data-startparallax="0" data-endparallax="0">
+                                        <div class="item-parallax">
+                                            <div class="item-appear">                                    
+                                                <div class="item-content">                            	                                    
+                                                    <div class="item-wrap-image">
+                                                        <img src="images/03hero.jpg" class="item-image grid__item-img trigger-item-link" alt="GUNA – Coming Soon" style="opacity: 0.5;">
+                                                    </div>
+                                                    <img class="grid__item-img grid__item-img--large" src="images/03hero.jpg" alt="GUNA – Coming Soon" style="opacity: 0.5;" />
+                                                </div>                                            
+                                            </div>
+                                            <div class="item-caption-wrapper">
+                                                <div class="item-caption">         
+                                                    <div class="item-arrow"><i class="arrow-icon"></i></div>
+                                                    <div class="item-date"></div>
+                                                    <div class="item-cat">Next Collection</div>
+                                                    <div class="item-title"><span>Coming</span> <span>Soon...</span></div>                                                    
+                                                </div>
+                                            </div>
+                                        </div>                                    
+                                    </div>
+                                    
+                                    <!-- Coming Soon -->
+                                    <div class="item delayed-item trigger-item video" data-color="#3d5662" data-firstline="Coming" data-secondline="Soon" data-startparallax="-0.3" data-endparallax="0.3">
+                                        <div class="item-parallax">
+                                            <div class="item-appear">                                    	
+                                                <div class="item-content">                            	                                    
+                                                    <div class="item-wrap-image">
+                                                        <img src="images/04hero.jpg" class="item-image grid__item-img trigger-item-link" alt="GUNA – Coming Soon" style="opacity: 0.5;">
+                                                    </div>
+                                                    <img class="grid__item-img grid__item-img--large" src="images/04hero.jpg" alt="GUNA – Coming Soon" style="opacity: 0.5;" />
+                                                </div>                                            
+                                            </div>
+                                            <div class="item-caption-wrapper">
+                                                <div class="item-caption">        
+                                                    <div class="item-arrow"><i class="arrow-icon"></i></div>
+                                                    <div class="item-date"></div>
+                                                    <div class="item-cat">Next Collection</div>
+                                                    <div class="item-title"><span>Coming</span> <span>Soon...</span></div>                                                    
+                                                </div>
+                                            </div>
+                                        </div>                                   
+                                    </div>
+                                    
+                                    <!-- Coming Soon -->
+                                    <div class="item tall trigger-item photo" data-color="#3d5662" data-firstline="Coming" data-secondline="Soon" data-startparallax="0" data-endparallax="0.3">
+                                        <div class="item-parallax">
+                                            <div class="item-appear">                                    	
+                                                <div class="item-content">                            	                                    
+                                                    <div class="item-wrap-image">
+                                                        <img src="images/05hero.jpg" class="item-image grid__item-img trigger-item-link" alt="GUNA – Coming Soon" style="opacity: 0.5;">
+                                                    </div>
+                                                    <img class="grid__item-img grid__item-img--large" src="images/05hero.jpg" alt="GUNA – Coming Soon" style="opacity: 0.5;" />                                    
+                                                </div>
+                                            </div>
+                                            <div class="item-caption-wrapper">
+                                                <div class="item-caption">        
+                                                    <div class="item-arrow"><i class="arrow-icon"></i></div>
+                                                    <div class="item-date"></div>
+                                                    <div class="item-cat">Next Collection</div>
+                                                    <div class="item-title"><span>Coming</span> <span>Soon...</span></div>                                                    
+                                                </div>
+                                            </div>
+                                        </div>                                    
+                                    </div>
+                                    
+                                    <!-- Coming Soon -->
+                                    <div class="item delayed-item trigger-item video" data-color="#3d5662" data-firstline="Coming" data-secondline="Soon" data-startparallax="0" data-endparallax="0">
+                                        <div class="item-parallax">
+                                            <div class="item-appear">                                    	
+                                                <div class="item-content">                            	                                    
+                                                    <div class="item-wrap-image">
+                                                        <img src="images/06hero.jpg" class="item-image grid__item-img trigger-item-link" alt="GUNA – Coming Soon" style="opacity: 0.5;">
+                                                    </div>
+                                                    <img class="grid__item-img grid__item-img--large" src="images/06hero.jpg" alt="GUNA – Coming Soon" style="opacity: 0.5;" />
+                                                </div>                                            
+                                            </div>
+                                            <div class="item-caption-wrapper">
+                                                <div class="item-caption">        
+                                                    <div class="item-arrow"><i class="arrow-icon"></i></div>
+                                                    <div class="item-date"></div>
+                                                    <div class="item-cat">Next Collection</div>
+                                                    <div class="item-title"><span>Coming</span> <span>Soon...</span></div>                                                    
+                                                </div>
+                                            </div>
+                                        </div>                                   
+                                    </div>
+                                
+                                </div>
+                                
+                                <!--/Portfolio -->                
+                            </div>
+                            <!--/Portfolio Wrap -->
+                            
+                        
+                        </div>
+                        <!--/Main Page Content -->
+                                             
+                        
+                        <!-- Page Navigation --> 
+                        <div id="page-nav">
+                            <div class="page-nav-wrap">
+                                <div class="page-nav-caption content-max-width block-title marquee-title1">                                 
+                                    <div class="inner">
+                                        <div class="hero-arrow"><i class="arrow-icon"></i></div>
+                                        <div class="next-hero-subtitle"><span>Explore SERENO</span></div>
+                                        <a class="page-title next-ajax-link-page" data-type="page-transition" data-firstline="Next" data-secondline="Page" href="sereno.html">
+                                            <div class="next-hero-title-wrapper"><div class="next-hero-title"><span>Sereno</span> <span>Collective</span></div></div>
+                                        </a>
+                                    </div>               
+                                </div>
+                            </div>
+                        </div>      
+                        <!--/Page Navigation -->
+                        
+                                
+                    </div>
+                    <!--/Main Content --> 
+                
+                </div>
+                <!--/Main -->
+                
+                <!-- Footer -->
+                <footer class="hidden">        	
+                    <div id="footer-container">
+                        
+                        <div id="backtotop" class="button-wrap left">
+                            <div class="icon-wrap parallax-wrap">
+                                <div class="button-icon parallax-element">
+                                    <i class="fa-solid fa-angle-up"></i>
+                                </div>
+                            </div>
+                            <div class="button-text sticky left"><span data-hover="Back Top">Back Top</span></div> 
+                        </div>
+                        
+                        <div class="footer-middle">
+                            <div class="copyright">2024 © <a class="link" target="_blank" href="#">Natalia</a>. All rights reserved.</div>
+                        </div>
+                        
+                        <div class="socials-wrap">            	
+                            <div class="socials-icon"><i class="fa-solid fa-share-nodes"></i></div>
+                            <div class="socials-text">Follow</div>
+                            <ul class="socials">
+                                <li><span class="parallax-wrap"><a class="parallax-element" href="#" target="_blank">Ig</a></span></li>
+                                <li><span class="parallax-wrap"><a class="parallax-element" href="#" target="_blank">Sc</a></span></li>
+                            </ul>                
+                        </div>
+                        
+                    </div>
+                </footer>
+                <!--/Footer -->
+            
+        
+        	</div>
+            <!--/Content Scroll -->
+            
+            
+            <div class="thumb-wrapper">
+                <div class="thumb-container">
+                    <div class="thumb-page" data-src="images/01hero.jpg"></div>
+                    <div class="thumb-page" data-src="images/02hero.jpg"></div>
+                    <div class="thumb-page" data-src="images/03hero.jpg"></div>
+                    <div class="thumb-page" data-src="images/04hero.jpg"></div>
+                    <div class="thumb-page" data-src="images/05hero.jpg"></div>
+                    <div class="thumb-page" data-src="images/06hero.jpg"></div>
+                </div>
+            </div>           
+            
+            <div id="app"></div>
+            
+            
+		</div>    
+        <!--/Page Content -->
+    
+		</div>
+	</main>
+    
+    
+    
+    
+    <div class="cd-cover-layer"></div>
+    <div id="magic-cursor">
+        <div id="ball">
+        	<div id="ball-drag-x"></div>
+            <div id="ball-drag-y"></div>
+        	<div id="ball-loader"></div>
+        </div>
+    </div>
+    <div id="clone-image">
+    	<div class="hero-translate"></div>
+    </div>
+    <div id="rotate-device"></div>
+    
+    
+		
+    <script src="js/jquery.min.js"></script>    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/gsap.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/ScrollToPlugin.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/Draggable.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/EasePack.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.7/ScrollMagic.min.js"></script>    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.8/plugins/animation.gsap.min.js" ></script>
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js'></script>
+	<script src='https://cdnjs.cloudflare.com/ajax/libs/jquery.imagesloaded/5.0.0/imagesloaded.pkgd.min.js'></script>
+	<script type="text/javascript" src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCpK1sWi3J3EbUOkF_K4-UHzi285HyFX5M&sensor=false"></script>
+	<script src="js/clapatwebgl.js"></script>
+	<script src="js/plugins.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/contact.js"></script>
+    <script src="js/scripts.js"></script>
+
+
+
+</body>
+
+</html>
+

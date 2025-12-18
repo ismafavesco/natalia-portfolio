@@ -1,0 +1,1027 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script>
+		(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+		(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+		m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+		})(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+		
+		ga('create', 'code_here', 'auto');
+		ga('send', 'pageview');
+	</script>
+    
+    <title>Nat · SERENO Collective</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="SERENO is a music collective hosting events curated by Natalia." />
+    <meta name="author" content="Nat Portfolio">
+    <meta charset="UTF-8" />    
+    <link rel="icon" type="image/ico" href="favicon.ico" />
+    <link href="style.css" rel="stylesheet" />
+    <link href="css/all.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700" rel="stylesheet"> 
+    
+    <style>
+        /* SERENO Page Specific Styles - Simple Video Background */
+        #hero.has-video {
+            position: relative;
+            height: 100vh;
+            overflow: hidden;
+        }
+        
+        #hero-video-wrapper {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            z-index: 0;
+            overflow: hidden;
+            background-color: #171717;
+        }
+        
+        #sereno-hero-video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            position: absolute;
+            top: 0;
+            left: 0;
+            display: block;
+        }
+        
+        #hero.has-video #hero-caption {
+            position: relative;
+            z-index: 2;
+            padding-top: 20vh;
+        }
+        
+        #hero.has-video .hero-title-wrapper {
+            margin-top: 20px;
+        }
+        
+        /* Mobile responsive */
+        @media only screen and (max-width: 768px) {
+            #hero.has-video {
+                height: 100vh;
+            }
+            
+            #hero-video-wrapper {
+                height: 100vh;
+            }
+            
+            #sereno-hero-video {
+                width: 100%;
+                height: 100%;
+            }
+            
+            #hero.has-video #hero-caption {
+                padding-top: 40vh !important;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+            }
+            
+            #hero.has-video.marquee-title #hero-caption {
+                padding-top: 35vh !important;
+            }
+            
+            #hero.has-video .hero-title-wrapper {
+                margin-top: 0 !important;
+            }
+            
+            #hero.has-video .marquee-title .hero-title-wrapper {
+                margin-top: 0 !important;
+            }
+            
+            #hero.has-video .hero-title {
+                font-size: clamp(32px, 8vw, 48px) !important;
+            }
+            
+            #hero.has-video .hero-subtitle {
+                font-size: clamp(14px, 3vw, 18px) !important;
+            }
+        }
+        
+        /* SERENO Hero - White colors */
+        #hero.has-video .hero-title,
+        #hero.has-video .hero-title span {
+            color: #FFFFFF !important;
+            text-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+        }
+        
+        #hero.has-video .hero-subtitle,
+        #hero.has-video .hero-subtitle span {
+            color: #FFFFFF !important;
+            text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+        }
+        
+        #hero.has-video .hero-arrow i.arrow-icon {
+            border-color: #FFFFFF !important;
+        }
+        
+        #hero.has-video .hero-arrow i.arrow-icon::after {
+            background-color: #FFFFFF !important;
+        }
+        
+        /* Dark overlay for better text readability */
+        #hero-video-wrapper::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(180deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.6) 100%);
+            z-index: 1;
+        }
+        
+        /* SERENO Text Styling */
+        #main-page-content .light-section {
+            background-color: #FFFFFF !important;
+        }
+        
+        #main-page-content .content-row h4.has-mask-fill {
+            font-size: 48px;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+            line-height: 1.2;
+            margin-bottom: 0;
+            color: #171717;
+        }
+        
+        #main-page-content .content-row p {
+            font-size: 18px;
+            line-height: 32px;
+            color: #333;
+            font-weight: 300;
+            letter-spacing: 0.2px;
+        }
+        
+        #main-page-content .content-row .one_half p {
+            font-size: 18px;
+            line-height: 32px;
+            color: #333;
+            font-weight: 300;
+            letter-spacing: 0.2px;
+        }
+        
+        /* Better spacing for text sections */
+        #main-page-content .content-row.row_padding_top {
+            padding-top: 5vw;
+        }
+        
+        /* SERENO Event Cards - Black text */
+        .portfolio-wrap .item .item-title,
+        .portfolio-wrap .item .item-title span {
+            color: #000000 !important;
+        }
+        
+        .portfolio-wrap .item .item-cat {
+            color: #000000 !important;
+        }
+        
+        .portfolio-wrap .item .item-date {
+            color: #000000 !important;
+        }
+        
+        /* SERENO Event Cards - Black arrow */
+        .portfolio-wrap .item .item-arrow i.arrow-icon {
+            border-color: #000000 !important;
+        }
+        
+        .portfolio-wrap .item .item-arrow i.arrow-icon::after {
+            background-color: #000000 !important;
+        }
+        
+        /* Text Generate Effect Styles */
+        .text-generate-effect {
+            color: #333;
+        }
+        
+        .text-generate-effect .text-word {
+            display: inline-block;
+            opacity: 0;
+            filter: blur(10px);
+            transition: filter 0.3s ease;
+        }
+        
+        .text-generate-effect .text-word.visible {
+            opacity: 1;
+            filter: blur(0px);
+        }
+        
+        #main-page-content .content-row.row_padding_bottom {
+            padding-bottom: 5vw;
+        }
+        
+        /* Reduce spacing for SERENO page specifically */
+        #main-page-content .content-row:first-of-type.row_padding_top {
+            padding-top: 8vw;
+        }
+        
+        #main-page-content .content-row:not(:last-child).row_padding_bottom {
+            padding-bottom: 3vw;
+        }
+        
+        /* Ensure white background for SERENO content */
+        #main-content {
+            background-color: #FFFFFF !important;
+        }
+        
+        /* SERENO Images Gallery Styling */
+        #main-page-content .sereno-image-large,
+        #main-page-content .sereno-image-small {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        #main-page-content .image-wrapper {
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        
+        #main-page-content .image-wrapper::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(255, 215, 0, 0.1) 0%, rgba(0, 0, 0, 0.1) 100%);
+            z-index: 1;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+        
+        #main-page-content .image-wrapper:hover {
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+            transform: translateY(-5px);
+        }
+        
+        #main-page-content .image-wrapper:hover::before {
+            opacity: 1;
+        }
+        
+        #main-page-content .image-wrapper img {
+            transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94), filter 0.4s ease;
+            filter: brightness(1) contrast(1);
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        #main-page-content .image-wrapper:hover img {
+            transform: scale(1.05);
+            filter: brightness(1.1) contrast(1.1);
+        }
+        
+        /* Add subtle border effect */
+        #main-page-content .image-wrapper::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-radius: 8px;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            pointer-events: none;
+            z-index: 2;
+        }
+        
+        #main-page-content .image-wrapper:hover::after {
+            opacity: 1;
+        }
+        
+        /* Creative typography variations */
+        #main-page-content .content-row h4.has-mask-fill {
+            font-size: 52px;
+            font-weight: 600;
+            letter-spacing: -1px;
+            line-height: 1.1;
+            margin-bottom: 0;
+            color: #171717;
+            position: relative;
+        }
+        
+        #main-page-content .content-row h4.has-mask-fill::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: linear-gradient(90deg, #171717 0%, transparent 100%);
+        }
+        
+        /* Subtle text animations */
+        #main-page-content .content-row p {
+            opacity: 0.95;
+            transition: opacity 0.3s ease;
+        }
+        
+        #main-page-content .content-row:hover p {
+            opacity: 1;
+        }
+        
+        /* Hide extra text on mobile */
+        @media only screen and (max-width: 768px) {
+            .sereno-text-mobile-hide {
+                display: none !important;
+            }
+        }
+        
+        /* Mobile Responsive Styles */
+        @media only screen and (max-width: 768px) {
+            /* About SERENO Section - Stack vertically on mobile */
+            #main-page-content .content-row[data-bgcolor="#fff"] > div > div[style*="grid"] {
+                grid-template-columns: 1fr !important;
+                gap: 30px !important;
+            }
+            
+            /* Force all grids to single column on mobile */
+            #main-page-content .content-max-width > div[style*="grid-template-columns"] {
+                grid-template-columns: 1fr !important;
+                gap: 30px !important;
+            }
+            
+            /* Images smaller on mobile - 60% width */
+            #main-page-content .image-wrapper {
+                margin-top: 0 !important;
+                width: 60% !important;
+                margin-left: auto;
+                margin-right: auto;
+            }
+            
+            #main-page-content .image-wrapper img {
+                width: 100%;
+                height: auto;
+            }
+            
+            /* Title smaller on mobile */
+            #main-page-content .content-row h4.has-mask-fill {
+                font-size: 36px;
+                margin-bottom: 20px;
+            }
+            
+            /* Text spacing on mobile */
+            #main-page-content .content-row p {
+                font-size: 16px;
+                line-height: 28px;
+                margin-top: 20px !important;
+            }
+            
+            /* Reduce padding on mobile */
+            #main-page-content .content-row.row_padding_top {
+                padding-top: 8vw !important;
+            }
+            
+            #main-page-content .content-row.row_padding_bottom {
+                padding-bottom: 8vw !important;
+            }
+            
+            /* Content max-width adjustments */
+            #main-page-content .content-max-width {
+                padding: 0 20px !important;
+            }
+            
+            /* Hero video adjustments */
+            #hero.has-video #hero-caption {
+                padding-top: 15vh !important;
+            }
+        }
+        
+        @media only screen and (max-width: 480px) {
+            /* Images even smaller on very small screens - 50% width */
+            #main-page-content .image-wrapper {
+                width: 50% !important;
+            }
+            
+            #main-page-content .content-row h4.has-mask-fill {
+                font-size: 28px;
+            }
+            
+            #main-page-content .content-row p {
+                font-size: 15px;
+                line-height: 26px;
+            }
+            
+            #hero.has-video #hero-caption {
+                padding-top: 12vh !important;
+            }
+            
+            #main-page-content .content-max-width {
+                padding: 0 15px !important;
+            }
+        }
+    </style>
+   
+</head>
+
+
+<body class="hidden hidden-ball smooth-scroll" data-primary-color="#ff0000">
+
+	
+	<main>		
+        <!-- Preloader -->
+        <div class="preloader-wrap" data-firstline="Stay" data-secondline="Relaxed">
+            <div class="outer">
+                <div class="inner">                    
+                    <div class="trackbar">
+                    	<ul class="preloader-intro">
+                        	<li class="preloader-list">Friends</li>
+                            <li class="preloader-list">DJ</li>
+                            <li class="preloader-list">Sereno</li>
+                            <li class="preloader-list">Music</li>
+                            <li class="preloader-list">Good Vibes</li>
+                        </ul>
+                        <div class="loadbar"></div>
+                    </div>
+                    <div class="percentage-wrapper"><div class="percentage" id="precent"></div></div>
+                    <div class="percentage-intro">Tuning the decks on</div>                     
+                </div>
+            </div>
+        </div>
+        <!--/Preloader -->      
+        
+        <div class="cd-index cd-main-content">
+    
+        <!-- Page Content -->
+        <div id="page-content" class="dark-content" data-bgcolor="#fff">
+            
+            <!-- Header -->
+            <header class="fullscreen-menu invert-header" data-menucolor="#171717">
+                <div id="header-container">
+                
+                <!-- Logo -->
+                <div id="logo" class="hide-ball">
+                    <a class="ajax-link" data-type="page-transition" href="index.html">
+                        <img class="black-logo" src="images/sereno/discoball.png" alt="SERENO Logo">
+                        <img class="white-logo" src="images/sereno/discoball.png" alt="SERENO Logo">
+                    </a>
+                </div>
+                <!--/Logo -->
+                
+                <!-- Navigation -->
+                <nav> 
+                	<div class="nav-height">
+                        <div class="outer">
+                            <div class="inner">           
+                                <ul data-breakpoint="1025" class="flexnav">
+                                    <li class="link menu-timeline">
+                                        <a class="ajax-link active" href="index.html" data-type="page-transition">
+                                            <div class="before-span">
+                                                <span data-hover="Welcome">Welcome</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    
+                                    <li class="link menu-timeline">
+                                        <a class="ajax-link" data-type="page-transition" href="about.html">
+                                            <div class="before-span">
+                                                <span data-hover="ME">ME</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                   
+                                    <li class="link menu-timeline">
+                                        <a class="ajax-link" href="guna.html" data-type="page-transition">
+                                            <div class="before-span">
+                                                <span data-hover="GUNA">GUNA</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="link menu-timeline">
+                                        <a class="ajax-link" data-type="page-transition" href="contact.html">
+                                            <div class="before-span">
+                                                <span data-hover="CONTACT">CONTACT</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                </ul>
+                                  
+                            </div>
+                        </div> 
+                    </div>          
+                </nav>
+                <!--/Navigation -->
+                
+                <!-- Menu Burger -->
+                <div class="button-wrap right menu burger-lines">
+                    <div class="icon-wrap parallax-wrap">
+                        <div class="button-icon parallax-element">
+                            <div id="burger-wrapper">
+                                <div id="menu-burger">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="button-text sticky right"><span data-hover="Menu">Menu</span></div> 
+                </div>
+                <!--/Menu Burger -->
+            
+                </div>
+            </header>
+            <!--/Header -->        
+            
+            
+            <div id="show-filters" class="" data-tooltip="Show Filters" data-placement="top">
+                <div class="show-filters-wrap parallax-wrap">                                                    
+                    <div class="open-filters parallax-element">
+                        <i class="fa-solid fa-sort"></i> 
+                    </div> 
+                </div> 
+            </div>
+            
+            
+            <!-- Filters Overlay -->
+            <div id="filters-overlay">                
+                <div id="close-filters"></div>
+                <div class="outer">
+                    <div class="inner">    
+                        <ul id="filters">
+                            <li class="filters-timeline link"><a id="all" href="#" data-filter="*" class="active hide-ball">All Events</a></li>
+                            <li class="filters-timeline link"><a href="#" data-filter=".photo" class="hide-ball">Photo & Visuals</a></li>                                                       
+                            <li class="filters-timeline link"><a href="#" data-filter=".branding" class="hide-ball">Beach Parties</a></li> 
+                            <li class="filters-timeline link"><a href="#" data-filter=".design" class="hide-ball">Club Nights</a></li>
+                            <li class="filters-timeline link"><a href="#" data-filter=".video" class="hide-ball">Live Sets & Recaps</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <!-- Filters Overlay -->
+            
+            <!-- Content Scroll -->
+            <div id="content-scroll">
+            
+                <!-- Main -->
+                <div id="main">
+                
+                    <!-- Hero Section with Video -->
+                    <div id="hero" class="has-video">
+                        <div id="hero-styles">
+                            <div id="hero-caption" class="content-max-width parallax-scroll-caption block-title marquee-title">
+                                <div class="inner">                                	
+                                    <div class="hero-arrow"><i class="arrow-icon"></i></div>
+                                    <h5 class="hero-subtitle"><span>SERENO Collective</span></h5>                                                                 
+                                    <div class="hero-title-wrapper">
+										<h1 class="hero-title">
+											<span>Letting The Music Do The Talking  </span>
+										</h1>
+									</div>                                    
+                                </div>
+                            </div>                                  
+                        </div>
+                        <!-- Video Background -->
+                        <div id="hero-video-wrapper">
+                            <video id="sereno-hero-video" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="">
+                                <source src="images/sereno/See%20you%20guys%20later%20%23sereno.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                    </div>                      
+                    <!--/Hero Section -->   
+                         
+                    
+                    <!-- Main Content -->
+                    <div id="main-content">
+                        <!-- Main Page Content -->
+                        <div id="main-page-content">
+                            
+                            <!-- About SERENO Section -->
+                            <div class="content-row row_padding_top light-section full" data-bgcolor="#fff" style="padding-bottom: 3vw;">
+                                <div class="content-max-width" style="max-width: 1400px; margin: 0 auto; padding: 0 40px;">
+                                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start;">
+                                        <div>
+                                            <h4 class="has-mask-fill">About SERENO</h4>
+                                            <p class="text-generate-effect" data-text="SERENO started as a way to bring people together through music that feels like home, steady, and full of warmth." style="font-size: 18px; line-height: 32px; margin-top: 30px;"></p>
+                                            <p class="text-generate-effect sereno-text-mobile-hide" data-text="Each event is curated with intention: the right DJs, the right energy, the right moment. From beach sunsets to rooftop nights, SERENO is about creating spaces where house music and good vibes flow together." style="font-size: 18px; line-height: 32px; margin-top: 30px;"></p>
+                                        </div>
+                                        <div class="image-wrapper has-animation" data-delay="150" style="width: 100%; overflow: hidden; border-radius: 4px;">
+                                            <img src="images/sereno/sereno1.jpg" alt="SERENO Event" style="width: 100%; height: auto; display: block; object-fit: cover;">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--/About SERENO Section -->
+                            
+                     
+                            
+                            <!-- More About SERENO Section -->
+                            <div class="content-row light-section full" data-bgcolor="#fff" style="padding-top: 4vw; padding-bottom: 8vw;">
+                                <div class="content-max-width" style="max-width: 1400px; margin: 0 auto; padding: 0 40px;">
+                                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start;">
+                                        <div class="image-wrapper has-animation" data-delay="200" style="width: 100%; overflow: hidden; border-radius: 4px;">
+                                            <img src="images/sereno/sereno4.jpg" alt="SERENO Event" style="width: 100%; height: auto; display: block; object-fit: cover;">
+                                        </div>
+                                        <div>
+                                            <p class="text-generate-effect" data-text="We believe in the power of community, connection, and the moments that happen when the right people come together with the right sound. Every SERENO night is a story waiting to be told, a memory waiting to be made." style="font-size: 18px; line-height: 32px; text-align: left;"></p>
+                                            <p class="text-generate-effect sereno-text-mobile-hide" data-text="SERENO is more than just events it's a collective built on the foundation of authentic experiences. We curate each gathering to feel intimate yet expansive, where the music becomes the thread that connects everyone in the room. Whether it's an intimate beach session at sunset or a late-night rooftop party, every SERENO event is designed to create lasting memories and meaningful connections." style="font-size: 18px; line-height: 32px; text-align: left; margin-top: 20px;"></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--/More About SERENO Section -->
+                            
+                            <!-- Portfolio Wrap -->
+                            <div id="itemsWrapperLinks" class="portfolio-wrap overlapping-grid content-max-width fade-scaleout-effect">                
+                                <!-- Portfolio Columns -->
+                                <div id="itemsWrapper" class="portfolio webgl-fitthumbs fx-three">
+                                    
+                                    <!-- EVENT 01 -->
+                                    <div class="item trigger-item branding design" data-color="#95121e" data-firstline="View" data-secondline="Recap" data-scrub="0.2">
+                                    	<div class="item-parallax">
+                                            <div class="item-appear">                                    		
+                                                <div class="item-content">                            	                                    
+                                                    <a class="item-wrap ajax-link-project" data-type="page-transition" href="project01.html"></a>
+                                                    <div class="item-wrap-image">
+                                                    	<img src="images/sereno/sereno vol 1.jpg" class="item-image grid__item-img trigger-item-link" alt="Sereno Zihua Sunset Session">
+                                                    </div>
+                                                    <img class="grid__item-img grid__item-img--large" src="images/sereno/sereno vol 1.jpg" alt="Sereno Zihua Sunset Session" />
+                                                </div>                                             
+                                            </div>
+                                            <div class="item-caption-wrapper">
+                                                <div class="item-caption">
+                                                    <div class="item-arrow"><i class="arrow-icon"></i></div>
+                                                    <div class="item-date">2025 · Zihuatanejo</div>
+                                                    <div class="item-cat">Sunset Session</div>
+                                                    <div class="item-title"><span>Sereno</span> <span>VOL</span> <span>1</span></div>                                                    
+                                                </div>
+                                            </div>
+                                        </div>                                        
+                                    </div>
+                                    
+                                    <!-- EVENT 02 -->
+                                    <div class="item delayed-item trigger-item design photo" data-color="#963a8d" data-firstline="View" data-secondline="Gallery" data-scrub="0.5">
+                                    	<div class="item-parallax">
+                                            <div class="item-appear">                                    	
+                                                <div class="item-content">                            	                                    
+                                                    <a class="item-wrap ajax-link-project" data-type="page-transition" href="project02.html"></a>
+                                                    <div class="item-wrap-image">
+                                                    	<img src="images/sereno/sereno vol 2.jpg" class="item-image grid__item-img trigger-item-link" alt="Sereno Rooftop Session">
+                                                    </div>
+                                                    <img class="grid__item-img grid__item-img--large" src="images/sereno/sereno vol 2.jpg" alt="Sereno Rooftop Session" />
+                                                </div>                                            
+                                            </div>
+                                            <div class="item-caption-wrapper">
+                                                <div class="item-caption">         
+                                                    <div class="item-arrow"><i class="arrow-icon"></i></div>
+                                                    <div class="item-date">2025 · Zihuatanejo</div>
+                                                    <div class="item-cat">Sunset Session</div>
+                                                    <div class="item-title"><span>Sereno</span> <span>VOL</span> <span>2</span></div>                                                    
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- EVENT 03 -->
+                                    <!--
+                                    <div class="item trigger-item design photo change-header" data-color="#a77e69" data-firstline="View" data-secondline="Recap" data-scrub="0.2">
+                                    	<div class="item-parallax">
+                                            <div class="item-appear">                                    
+                                                <div class="item-content">                            	                                    
+                                                    <a class="item-wrap ajax-link-project" data-type="page-transition" href="project03.html"></a>
+                                                    <div class="item-wrap-image">
+                                                    	<img src="images/03hero.jpg" class="item-image grid__item-img trigger-item-link" alt="Sereno Garden Party">
+                                                    </div>
+                                                    <img class="grid__item-img grid__item-img--large" src="images/03hero.jpg" alt="Sereno Garden Party" />
+                                                </div>                                            
+                                            </div>
+                                            <div class="item-caption-wrapper">
+                                                <div class="item-caption">         
+                                                    <div class="item-arrow"><i class="arrow-icon"></i></div>
+                                                    <div class="item-date">2023 · Private Villa</div>
+                                                    <div class="item-cat">Daytime Gathering</div>
+                                                    <div class="item-title"><span>Garden</span> <span>Disco</span> <span>Series</span></div>                                                    
+                                                </div>
+                                            </div>
+                                        </div>                                    
+                                    </div>
+                                    -->
+                                    
+                                    <!-- EVENT 04 -->
+                                    <!--
+                                    <div class="item delayed-item trigger-item video" data-color="#3d5662" data-firstline="Play" data-secondline="Excerpt" data-scrub="0.5">
+                                    	<div class="item-parallax">
+                                            <div class="item-appear">                                    	
+                                                <div class="item-content">                            	                                    
+                                                    <a class="item-wrap ajax-link-project" data-type="page-transition" href="project04.html"></a>
+                                                    <div class="item-wrap-image">
+                                                    	<img src="images/04hero.jpg" class="item-image grid__item-img trigger-item-link" alt="Sereno Boiler Room Style">
+                                                    </div>
+                                                    <img class="grid__item-img grid__item-img--large" src="images/04hero.jpg" alt="Sereno Boiler Room Style" />
+                                                </div>                                            
+                                            </div>
+                                            <div class="item-caption-wrapper">
+                                                <div class="item-caption">        
+                                                    <div class="item-arrow"><i class="arrow-icon"></i></div>
+                                                    <div class="item-date">2023 · Mexico City</div>
+                                                    <div class="item-cat">Live Recording</div>
+                                                    <div class="item-title"><span>Close</span> <span>Room</span> <span>Energy</span></div>                                                    
+                                                </div>
+                                            </div>
+                                        </div>                                   
+                                    </div>
+                                    -->
+                                    
+                                    <!-- EVENT 05 -->
+                                    <!--
+                                    <div class="item trigger-item photo" data-color="#7a8039" data-firstline="View" data-secondline="Gallery" data-scrub="0.2">
+                                    	<div class="item-parallax">
+                                            <div class="item-appear">                                    	
+                                                <div class="item-content">                            	                                    
+                                                    <a class="item-wrap ajax-link-project" data-type="page-transition" href="project05.html"></a>
+                                                    <div class="item-wrap-image">
+                                                    	<img src="images/05hero.jpg" class="item-image grid__item-img trigger-item-link" alt="Sereno Beach Weekender">
+                                                    </div>
+                                                    <img class="grid__item-img grid__item-img--large" src="images/05hero.jpg" alt="Sereno Beach Weekender" />                                    
+                                                </div>
+                                            </div>
+                                            <div class="item-caption-wrapper">
+                                                <div class="item-caption">        
+                                                    <div class="item-arrow"><i class="arrow-icon"></i></div>
+                                                    <div class="item-date">2022 · Pacific Coast</div>
+                                                    <div class="item-cat">Weekender</div>
+                                                    <div class="item-title"><span>Three</span> <span>Days</span> <span>Of House</span></div>                                                    
+                                                </div>
+                                            </div>
+                                        </div>                                    
+                                    </div>
+                                    -->
+                                    
+                                    <!-- EVENT 06 -->
+                                    <!--
+                                    <div class="item delayed-item trigger-item video" data-color="#af8b6f" data-firstline="Play" data-secondline="Mix" data-scrub="0.5">
+                                    	<div class="item-parallax">
+                                            <div class="item-appear">                                    	
+                                                <div class="item-content">                            	                                    
+                                                    <a class="item-wrap ajax-link-project" data-type="page-transition" href="project06.html"></a>
+                                                    <div class="item-wrap-image">
+                                                    	<img src="images/06hero.jpg" class="item-image grid__item-img trigger-item-link" alt="Sereno Afterhours">
+                                                    </div>
+                                                    <img class="grid__item-img grid__item-img--large" src="images/06hero.jpg" alt="Sereno Afterhours" />
+                                                </div>                                            
+                                            </div>
+                                            <div class="item-caption-wrapper">
+                                                <div class="item-caption">        
+													<div class="item-arrow"><i class="arrow-icon"></i></div>
+                                                    <div class="item-date">2022 · Secret Location</div>
+                                                    <div class="item-cat">Afterhours</div>
+                                                    <div class="item-title"><span>Slow</span> <span>Burn</span> <span>Closing</span></div>                                                    
+                                                </div>
+                                            </div>
+                                        </div>                                   
+                                    </div>
+                                    -->
+                                    
+                                </div>
+                                <!--/Portfolio -->                
+                            </div>
+                            <!--/Portfolio Wrap -->
+                            
+                        </div>
+                        <!--/Main Page Content -->
+                                             
+                        <!-- Page Navigation --> 
+                        <div id="page-nav">
+                            <div class="page-nav-wrap">
+                                <div class="page-nav-caption content-max-width block-title marquee-title">                                 
+                                    <div class="inner">
+                                        <div class="hero-arrow"><i class="arrow-icon"></i></div>
+                                        <div class="next-hero-subtitle"><span>About Natalia</span></div>
+                                        <a class="page-title next-ajax-link-page" data-type="page-transition" data-firstline="Next" data-secondline="Page" href="about.html">                                            
+                                            <div class="next-hero-title-wrapper"><div class="next-hero-title"><span> The Mind Behind SERENO</span></div></div>
+                                        </a>
+                                    </div>               
+                                </div>
+                            </div>
+                        </div>      
+                        <!--/Page Navigation -->
+                                
+                    </div>
+                    <!--/Main Content --> 
+                
+                </div>
+                <!--/Main -->
+                
+                <!-- Footer -->
+                <footer class="hidden">        	
+                    <div id="footer-container">
+                        
+                        <div id="backtotop" class="button-wrap left">
+                            <div class="icon-wrap parallax-wrap">
+                                <div class="button-icon parallax-element">
+                                    <i class="fa-solid fa-angle-up"></i>
+                                </div>
+                            </div>
+                            <div class="button-text sticky left"><span data-hover="Back Top">Back Top</span></div> 
+                        </div>
+                        
+                        <div class="footer-middle">
+                            <div class="copyright">2024 © <a class="link" target="_blank" href="#">Natalia</a>. All rights reserved.</div>
+                        </div>
+                        
+                        <div class="socials-wrap">            	
+                            <div class="socials-icon"><i class="fa-solid fa-share-nodes"></i></div>
+                            <div class="socials-text">Follow</div>
+                            <ul class="socials">
+                                <li><span class="parallax-wrap"><a class="parallax-element" href="https://www.instagram.com/sereno.collective/" target="_blank">Sereno</a></span></li>
+                            </ul>                
+                        </div>
+                        
+                    </div>
+                </footer>
+                <!--/Footer -->
+            
+        
+        	</div>
+            <!--/Content Scroll -->
+            
+            
+            <div class="thumb-wrapper">
+                <div class="thumb-container">
+                    <div class="thumb-page" data-src="images/01hero.jpg"></div>
+                    <div class="thumb-page" data-src="images/02hero.jpg"></div>
+                    <div class="thumb-page" data-src="images/03hero.jpg"></div>
+                    <div class="thumb-page" data-src="images/04hero.jpg"></div>
+                    <div class="thumb-page" data-src="images/05hero.jpg"></div>
+                    <div class="thumb-page" data-src="images/06hero.jpg"></div>
+                </div>
+            </div>           
+            
+            <div id="app"></div>
+            
+		</div>    
+        <!--/Page Content -->
+    
+		</div>
+	</main>
+    
+    <div class="cd-cover-layer"></div>
+    <div id="magic-cursor">
+        <div id="ball">
+        	<div id="ball-drag-x"></div>
+            <div id="ball-drag-y"></div>
+        	<div id="ball-loader"></div>
+        </div>
+    </div>
+    <div id="clone-image">
+    	<div class="hero-translate"></div>
+    </div>
+    <div id="rotate-device"></div>
+    
+    <script src="js/jquery.min.js"></script>    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/gsap.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/ScrollToPlugin.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/Draggable.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/EasePack.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.7/ScrollMagic.min.js"></script>    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.8/plugins/animation.gsap.min.js" ></script>
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js'></script>
+	<script src='https://cdnjs.cloudflare.com/ajax/libs/jquery.imagesloaded/5.0.0/imagesloaded.pkgd.min.js'></script>
+	<script type="text/javascript" src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCpK1sWi3J3EbUOkF_K4-UHzi285HyFX5M&sensor=false"></script>
+    <script src="js/clapatwebgl.js"></script>
+    <script src="js/plugins.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/contact.js"></script>
+    <script src="js/scripts.js"></script>
+    
+    <script>
+        // Wait for all scripts to load
+        window.addEventListener('load', function() {
+            // Video autoplay with mobile support
+            (function() {
+            var video = document.getElementById('sereno-hero-video');
+            if (video) {
+                // Set video properties
+                video.muted = true;
+                video.loop = true;
+                video.setAttribute('playsinline', '');
+                video.setAttribute('webkit-playsinline', '');
+                
+                // Force video to be visible
+                video.style.display = 'block';
+                video.style.opacity = '1';
+                
+                // Try to load and play
+                video.load();
+                
+                var playVideo = function() {
+                    var promise = video.play();
+                    if (promise !== undefined) {
+                        promise.catch(function(error) {
+                            console.log('Autoplay prevented:', error);
+                        });
+                    }
+                };
+                
+                // Try to play immediately
+                playVideo();
+                
+                // Also try when video can play
+                video.addEventListener('loadeddata', playVideo);
+                video.addEventListener('canplay', playVideo);
+                
+                // Fallback: play on user interaction
+                var playOnInteraction = function() {
+                    playVideo();
+                };
+                document.addEventListener('touchstart', playOnInteraction, { once: true });
+                document.addEventListener('click', playOnInteraction, { once: true });
+            }
+            
+                // Text Generate Effect
+                setTimeout(function() {
+                    if (typeof gsap === 'undefined') {
+                        console.log('GSAP not loaded');
+                        return;
+                    }
+                    
+                    // Register ScrollTrigger plugin if available
+                    if (typeof ScrollTrigger !== 'undefined') {
+                        gsap.registerPlugin(ScrollTrigger);
+                    }
+                    
+                    var textElements = document.querySelectorAll('.text-generate-effect');
+                    
+                    if (textElements.length === 0) {
+                        return;
+                    }
+                    
+                    textElements.forEach(function(element) {
+                        var text = element.getAttribute('data-text');
+                        if (!text) return;
+                        
+                        // Split text into words
+                        var wordsArray = text.split(' ');
+                        var html = '';
+                        
+                        wordsArray.forEach(function(word, index) {
+                            html += '<span class="text-word">' + word + '</span> ';
+                        });
+                        
+                        element.innerHTML = html;
+                        
+                        // Get word spans after creating them
+                        var wordSpans = element.querySelectorAll('.text-word');
+                        
+                        if (wordSpans.length === 0) return;
+                        
+                        // Set initial state
+                        gsap.set(wordSpans, {
+                            opacity: 0,
+                            filter: 'blur(10px)'
+                        });
+                        
+                        // Animate on scroll
+                        if (typeof ScrollTrigger !== 'undefined') {
+                            gsap.to(wordSpans, {
+                                opacity: 1,
+                                filter: 'blur(0px)',
+                                duration: 0.5,
+                                stagger: 0.2,
+                                ease: 'power2.out',
+                                scrollTrigger: {
+                                    trigger: element,
+                                    start: 'top 80%',
+                                    toggleActions: 'play none none none',
+                                    once: true
+                                }
+                            });
+                        } else {
+                            // Fallback: animate immediately
+                            gsap.to(wordSpans, {
+                                opacity: 1,
+                                filter: 'blur(0px)',
+                                duration: 0.5,
+                                stagger: 0.2,
+                                ease: 'power2.out',
+                                delay: 0.5
+                            });
+                        }
+                    });
+                    
+                    // Refresh ScrollTrigger after creating new triggers
+                    if (typeof ScrollTrigger !== 'undefined') {
+                        ScrollTrigger.refresh();
+                    }
+                }, 1000);
+            })();
+        });
+    </script>
+
+</body>
+</html>
+
